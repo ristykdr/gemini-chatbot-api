@@ -46,7 +46,7 @@ app.post(
                 model: GEMINI_MODEL,
                 contents,
                 config: {
-                    temperature: 0.9,
+                    temperature: 0.2,
                     // systemInstruction: 'Jawab hanya menggunakan Bahasa Indonesia'
                     systemInstruction: `
                     anda adalah seorang coach trader saham, 
